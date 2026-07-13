@@ -47,7 +47,7 @@ fun VerseList(
     onReadingPositionChanged: (Verse) -> Unit
 ) {
     val listState = rememberLazyListState()
-    val cardColor = if (darkTheme) Color(0xFF111827) else Paper.copy(alpha = 0.92f)
+    val cardColor = if (darkTheme) DarkPanel else Paper.copy(alpha = 0.92f)
     val verseColor = if (darkTheme) Color(0xFFF3F4F6) else Color(0xFF172033)
     val readerFontSize = settings.fontSize.coerceIn(MinReaderTextPt, MaxReaderTextPt)
     LaunchedEffect(readingPositionVerse, selectedVerse?.number, verses) {

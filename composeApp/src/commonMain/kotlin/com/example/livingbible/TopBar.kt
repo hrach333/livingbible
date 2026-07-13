@@ -77,7 +77,7 @@ fun TopBar(
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .background(if (darkTheme) Color(0xFF111827).copy(alpha = 0.94f) else Color.White.copy(alpha = 0.88f))
+            .background(if (darkTheme) DarkPanel.copy(alpha = 0.94f) else Color.White.copy(alpha = 0.88f))
             .padding(horizontal = if (compact) 10.dp else 22.dp, vertical = if (compact) 8.dp else 10.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(14.dp)

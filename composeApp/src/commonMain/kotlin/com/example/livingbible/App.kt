@@ -560,7 +560,7 @@ private fun BibleReaderApp() {
 
     val topColor = if (settings.darkTheme) DarkTop else BackgroundTop
     val bottomColor = if (settings.darkTheme) DarkBottom else BackgroundBottom
-    val panelColor = if (settings.darkTheme) Color(0xFF111827) else Color(0xFFF8FBFF)
+    val panelColor = if (settings.darkTheme) DarkPanel else Color(0xFFF8FBFF)
     val textColor = if (settings.darkTheme) Color(0xFFE5E7EB) else Ink
 
     LaunchedEffect(Unit) {

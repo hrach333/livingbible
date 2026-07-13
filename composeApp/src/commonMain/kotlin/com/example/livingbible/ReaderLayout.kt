@@ -151,7 +151,7 @@ fun CompactReaderLayout(
                     .fillMaxHeight()
                     .width(330.dp)
                     .clip(RoundedCornerShape(topStart = 8.dp, bottomStart = 8.dp))
-                    .background(if (darkTheme) Color(0xFF111827) else Color.White)
+                    .background(if (darkTheme) DarkPanel else Color.White)
                     .pointerInput(crossReferences) {
                         detectHorizontalDragGestures { _, dragAmount ->
                             if (dragAmount > 18) {
@@ -218,7 +218,7 @@ fun BoxScope.ReferencesSideDrawer(
                 .fillMaxHeight()
                 .width(340.dp)
                 .clip(RoundedCornerShape(topStart = 8.dp, bottomStart = 8.dp))
-                .background(if (darkTheme) Color(0xFF111827) else Color.White)
+                .background(if (darkTheme) DarkPanel else Color.White)
                 .pointerInput(references) {
                     detectHorizontalDragGestures { _, dragAmount ->
                         if (dragAmount > 18) {
